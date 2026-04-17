@@ -5,4 +5,9 @@ When running Stationeers on OSX using CodeWeavers CrossOver, the game fails to d
 
 This requires an installed mod loader to run. See: https://github.com/StationeersLaunchPad/StationeersLaunchPad
 
-Download `PathPatch.zip` from Releases and unzip into `%HOME%/Documents/my games/Stationeers/mods/`
+In the in-game console, run the following commands to install:
+
+```
+slp repos add github.com/tsholmes/StationeersPathPatch
+slp repomods add pathpatch
+```
