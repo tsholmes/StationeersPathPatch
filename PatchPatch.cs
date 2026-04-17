@@ -5,24 +5,22 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using Assets.Scripts;
 using Assets.Scripts.Serialization;
-using BepInEx;
 using BepInEx.Configuration;
 using HarmonyLib;
 using UnityEngine;
 
 namespace PathPatch
 {
-  [BepInPlugin("pathpatch", "Path Patch", "0.1.1")]
-  class PathPatchMod : BaseUnityPlugin
+  class PathPatchMod : MonoBehaviour
   {
     public static ConfigEntry<bool> LogToConsole;
 
-    public void Awake()
+    public void OnLoaded(ConfigFile config)
     {
       if (Harmony.HasAnyPatches("PathPatch"))
         return;
 
-      LogToConsole = Config.Bind(
+      LogToConsole = config.Bind(
         new("Logging", "LogToConsole"),
         false,
         new("When enabled, logs directory delete errors to the in-game console")
