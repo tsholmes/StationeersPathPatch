@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModRepo
+  >
+  <ModVersion
+      ModID="pathpatch"
+      Version="0.1.2"
+      Name="Path Patch"
+      Author="tom_is_unlucky"
+      Url="https://github.com/tsholmes/StationeersPathPatch/releases/download/v0.1.2/PathPatch-0.1.2.zip"
+      Digest="sha256:02e2ba4c0ec18d70c92f07c97686412ecca3c191bdf09de6715ea084fd358e93"
+  />
+</ModRepo
+>

@@ -1,0 +1,15 @@
+{
+    "sha256:02e2ba4c0ec18d70c92f07c97686412ecca3c191bdf09de6715ea084fd358e93": {
+        "author": "tom_is_unlucky",
+        "branch": [],
+        "depends_on": [],
+        "digest": "sha256:02e2ba4c0ec18d70c92f07c97686412ecca3c191bdf09de6715ea084fd358e93",
+        "id": "pathpatch",
+        "name": "Path Patch",
+        "tag": [],
+        "url": "https://github.com/tsholmes/StationeersPathPatch/releases/download/v0.1.2/PathPatch-0.1.2.zip",
+        "version": "0.1.2"
+    },
+    "sha256:09dd07a57c8de820fabca59afc1f1b894c06703e03affb68a88c275d4e77be35": false,
+    "sha256:34239510725969f9e705128ccc102fd3754e191f15bf004a8dbde34e57493db1": false
+}
